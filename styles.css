@@ -1,0 +1,118 @@
+
+    body {
+      margin: 0;
+      font-family: 'Courier New', monospace;
+      background: radial-gradient(circle at top, #0f0f1f, #000);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 100vh;
+    }
+
+    /* Glassy Navbar */
+    nav {
+      width: 100%;
+      background: rgba(255, 20, 147, 0.1);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+      box-shadow: 0 0 20px rgba(255, 20, 147, 0.5);
+    }
+
+    nav h1 {
+      font-size: 22px;
+      color: #ff4de1;
+      text-shadow: 0 0 10px #ff4de1;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+      font-size: 16px;
+      color: #6ecfff;
+      transition: color 0.3s;
+    }
+
+    nav ul li:hover {
+      color: #ff4de1;
+      text-shadow: 0 0 10px #ff4de1;
+    }
+
+    /* Glassy Card */
+    .card {
+      margin-top: 60px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 40px rgba(255,20,147,0.5);
+      width: 350px;
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+    }
+
+    .card h2 {
+      margin-bottom: 20px;
+      color: #6ecfff;
+      text-shadow: 0 0 12px #6ecfff;
+    }
+
+    input {
+      width: 90%;
+      margin: 12px 0;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      font-size: 16px;
+      box-shadow: 0 0 10px rgba(110,207,255,0.5);
+      outline: none;
+    }
+
+    button {
+      margin-top: 18px;
+      width: 95%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(45deg, #ff4de1, #6ecfff);
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 0 20px #ff4de1;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #6ecfff;
+    }
+
+    /* Status Box */
+    #status {
+      margin-top: 20px;
+      padding: 12px;
+      border-radius: 10px;
+      background: rgba(0,0,0,0.5);
+      min-height: 40px;
+      font-size: 14px;
+      white-space: pre-line;
+      color: #ff4de1;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  
